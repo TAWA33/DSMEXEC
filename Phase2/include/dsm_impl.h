@@ -13,6 +13,8 @@
 #include <errno.h>
 #include <string.h>
 #include <assert.h>
+#include <netdb.h>
+
 
 //This constant can be modified
 #define PAGE_NUMBER (100)
@@ -81,6 +83,7 @@ typedef struct proc_conn_info proc_conn_info_t;
 struct dsm_proc {
   proc_conn_info_t connect_info;
   int              fd;
+  int              state;
 };
 typedef struct dsm_proc dsm_proc_t;
 
@@ -91,6 +94,10 @@ extern dsm_page_info_t table_page[];
 
 //internal function prototypes
 int              socket_creation(int *port_num, int type);
+ssize_t          write_full(int fd, const void *buf, size_t len);
+ssize_t          read_full(int fd, void *buf, size_t len);
+int              connection_2_dsmexec(char* hostname, char* dsm_port);
+int              connect_2_proc(int port_num, char* machine); 
 void            *num2address(int numpage);
 int              address2num(char *addr);
 void             dsm_change_info(int numpage, dsm_page_owner_t owner);
@@ -100,4 +107,7 @@ void             dsm_reset_page(int numpage);
 int              dsm_protect_page(int numpage, int prot);
 int              dsm_unmap_page(int numpage);
 
-#endif //__DSM_IMPL_H__
+void             request_page(int numpage, dsm_page_owner_t owner, dsm_proc_t *procs, pthread_mutex_t *io_mutex);
+
+void             dsm_finalize(void);
+#endif //__DSM_IMPL_H_

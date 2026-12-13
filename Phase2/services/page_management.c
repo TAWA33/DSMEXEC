@@ -79,3 +79,48 @@ int dsm_unmap_page(int numpage)
   return ret;
 }
 
+
+void request_page(int numpage, dsm_page_owner_t owner, dsm_proc_t *procs, pthread_mutex_t *io_mutex){
+  dsm_protect_page(numpage, PROT_READ | PROT_WRITE);
+
+  int target = (int) owner;
+  dsm_req_t req = { .type = DSM_REQ, .page_num = numpage, .source = dsm_node_id};
+
+  while(1){
+    pthread_mutex_lock(&io_mutex[target]);
+
+    if (write_full(procs[target].fd, &req, sizeof(req)) != sizeof(req)) {
+      perror("request_page/write");
+      exit(EXIT_FAILURE);
+    }
+    dsm_req_t resp;
+    do {
+      if (read_full(procs[target].fd, &resp, sizeof(resp)) != sizeof(resp)) {
+        perror("request_page/read");
+        exit(EXIT_FAILURE);
+      }
+      //fprintf(stdout, "MSG TYPE:%d / SOURCE: %d / PAGE_NUM:%d\n", resp.type, resp.source, resp.page_num);
+      if (resp.type == DSM_FINALIZE){
+        procs[target].state = 2;
+      }
+    } while(resp.type == DSM_FINALIZE);
+
+    if (resp.type == DSM_PAGE) {
+      if (read_full(procs[target].fd, num2address(numpage), PAGE_SIZE) != PAGE_SIZE) {
+        perror("request_page/read page");
+        exit(EXIT_FAILURE);
+      }
+      pthread_mutex_unlock(&io_mutex[target]);
+      dsm_change_info(numpage, (dsm_page_owner_t)dsm_node_id);
+      return;
+    }
+    if (resp.type == DSM_UPDATE) {
+      pthread_mutex_unlock(&io_mutex[target]);
+      target = resp.source;
+      continue;
+    }
+    pthread_mutex_unlock(&io_mutex[target]);
+    fprintf(stderr, "[PROC %d] bad msg type %u\n", dsm_node_id, resp.type);
+    exit(EXIT_FAILURE);
+  }
+}
