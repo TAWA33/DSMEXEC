@@ -1,0 +1,281 @@
+=========== DSMEXEC runs on : corneille 
+=========== Machine file (/tmp/machine_file) contents 
+okapi.pedago.ipb.fr
+caribou.pedago.ipb.fr
+babouin.pedago.ipb.fr
+lama.pedago.ipb.fr
+ 
+=========================================
+ 
+============== Versions of commands used ===========
+830798f586c6134fd6d1dae28635d7df9133762a  /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/dsmexec
+55a65b7d43124fc890b0ce016bc0c1d301ef5daf  /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/hello
+59513bb052505dc8b4fd81b17faffbb08bf821b6  /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/calcul
+49fa411c3562687eea19f15363b862f5b78ed670  /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/data_exchange
+====================================================
+ 
+ 
+=============== REGULAR TEST (calcul) ==============
+somme = 6
+====================================================
+ 
+ 
+====================================================
+================== DSMEXEC TESTS ===================
+====================================================
+ 
+================== hello (try #1) ==================
+=== Opening file: /tmp/machine_file
+Proc 0 correspond to machine okapi.pedago.ipb.fr
+Proc 1 correspond to machine caribou.pedago.ipb.fr
+Proc 2 correspond to machine babouin.pedago.ipb.fr
+Proc 3 correspond to machine lama.pedago.ipb.fr
+=== Call to childprocs_mgmt_setup
+=== Created socket on port: 33991
+=== Listener socket port is 33991
+=== Launching process 0/4 on machine: okapi.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/hello
+=== Launching process 1/4 on machine: caribou.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/hello
+=== Launching process 2/4 on machine: babouin.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/hello
+=== Launching process 3/4 on machine: lama.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/hello
+=== Call to wait_for_all_io
+[Proc 0 : okapi.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 1 : caribou.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 3 : lama.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 2 : babouin.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 1 : caribou.pedago.ipb.fr : stdout] Hello World
+[Proc 1 : caribou.pedago.ipb.fr : stdout] Hello World ... again
+[Proc 3 : lama.pedago.ipb.fr : stdout] Hello World
+[Proc 3 : lama.pedago.ipb.fr : stdout] Hello World ... again
+[Proc 0 : okapi.pedago.ipb.fr : stdout] Hello World
+[Proc 0 : okapi.pedago.ipb.fr : stdout] Hello World ... again
+=== Child 698426 exited with code 0
+=== Child 698428 exited with code 0
+=== Child 698425 exited with code 0
+[Proc 2 : babouin.pedago.ipb.fr : stdout] Hello World
+[Proc 2 : babouin.pedago.ipb.fr : stdout] Hello World ... again
+=== Child 698427 exited with code 0
+=== dsmexec cleanup ...
+=== Done
+================== hello (try #2) ==================
+=== Opening file: /tmp/machine_file
+Proc 0 correspond to machine okapi.pedago.ipb.fr
+Proc 1 correspond to machine caribou.pedago.ipb.fr
+Proc 2 correspond to machine babouin.pedago.ipb.fr
+Proc 3 correspond to machine lama.pedago.ipb.fr
+=== Call to childprocs_mgmt_setup
+=== Created socket on port: 45907
+=== Listener socket port is 45907
+=== Launching process 0/4 on machine: okapi.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/hello
+=== Launching process 1/4 on machine: caribou.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/hello
+=== Launching process 2/4 on machine: babouin.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/hello
+=== Launching process 3/4 on machine: lama.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/hello
+=== Call to wait_for_all_io
+[Proc 1 : caribou.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 3 : lama.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 1 : caribou.pedago.ipb.fr : stdout] Hello World
+[Proc 1 : caribou.pedago.ipb.fr : stdout] Hello World ... again
+=== Child 698443 exited with code 0
+[Proc 3 : lama.pedago.ipb.fr : stdout] Hello World
+[Proc 3 : lama.pedago.ipb.fr : stdout] Hello World ... again
+=== Child 698445 exited with code 0
+[Proc 2 : babouin.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 2 : babouin.pedago.ipb.fr : stdout] Hello World
+[Proc 2 : babouin.pedago.ipb.fr : stdout] Hello World ... again
+=== Child 698444 exited with code 0
+[Proc 0 : okapi.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 0 : okapi.pedago.ipb.fr : stdout] Hello World
+[Proc 0 : okapi.pedago.ipb.fr : stdout] Hello World ... again
+=== Child 698442 exited with code 0
+=== dsmexec cleanup ...
+=== Done
+====================================================
+ 
+================== calcul (try #1) =================
+=== Opening file: /tmp/machine_file
+Proc 0 correspond to machine okapi.pedago.ipb.fr
+Proc 1 correspond to machine caribou.pedago.ipb.fr
+Proc 2 correspond to machine babouin.pedago.ipb.fr
+Proc 3 correspond to machine lama.pedago.ipb.fr
+=== Call to childprocs_mgmt_setup
+=== Created socket on port: 43585
+=== Listener socket port is 43585
+=== Launching process 0/4 on machine: okapi.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/calcul
+=== Launching process 1/4 on machine: caribou.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/calcul
+=== Launching process 2/4 on machine: babouin.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/calcul
+=== Launching process 3/4 on machine: lama.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/calcul
+=== Call to wait_for_all_io
+[Proc 0 : okapi.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 1 : caribou.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 3 : lama.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 1 : caribou.pedago.ipb.fr : stderr] somme = 6
+=== Child 698460 exited with code 0
+[Proc 0 : okapi.pedago.ipb.fr : stderr] somme = 6
+=== Child 698459 exited with code 0
+[Proc 3 : lama.pedago.ipb.fr : stderr] somme = 6
+=== Child 698462 exited with code 0
+[Proc 2 : babouin.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 2 : babouin.pedago.ipb.fr : stderr] somme = 6
+=== Child 698461 exited with code 0
+=== dsmexec cleanup ...
+=== Done
+================== calcul (try #2) =================
+=== Opening file: /tmp/machine_file
+Proc 0 correspond to machine okapi.pedago.ipb.fr
+Proc 1 correspond to machine caribou.pedago.ipb.fr
+Proc 2 correspond to machine babouin.pedago.ipb.fr
+Proc 3 correspond to machine lama.pedago.ipb.fr
+=== Call to childprocs_mgmt_setup
+=== Created socket on port: 42621
+=== Listener socket port is 42621
+=== Launching process 0/4 on machine: okapi.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/calcul
+=== Launching process 1/4 on machine: caribou.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/calcul
+=== Launching process 2/4 on machine: babouin.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/calcul
+=== Launching process 3/4 on machine: lama.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/calcul
+=== Call to wait_for_all_io
+[Proc 2 : babouin.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 3 : lama.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 1 : caribou.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 2 : babouin.pedago.ipb.fr : stderr] somme = 6
+[Proc 1 : caribou.pedago.ipb.fr : stderr] somme = 6
+[Proc 3 : lama.pedago.ipb.fr : stderr] somme = 6
+=== Child 698478 exited with code 0
+=== Child 698477 exited with code 0
+[Proc 0 : okapi.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 0 : okapi.pedago.ipb.fr : stderr] somme = 6
+=== Child 698476 exited with code 0
+=== Child 698479 exited with code 0
+=== dsmexec cleanup ...
+=== Done
+====================================================
+ 
+================ data_exchange (try #1) ============
+=== Opening file: /tmp/machine_file
+Proc 0 correspond to machine okapi.pedago.ipb.fr
+Proc 1 correspond to machine caribou.pedago.ipb.fr
+Proc 2 correspond to machine babouin.pedago.ipb.fr
+Proc 3 correspond to machine lama.pedago.ipb.fr
+=== Call to childprocs_mgmt_setup
+=== Created socket on port: 44591
+=== Listener socket port is 44591
+=== Launching process 0/4 on machine: okapi.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/data_exchange
+=== Launching process 1/4 on machine: caribou.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/data_exchange
+=== Launching process 2/4 on machine: babouin.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/data_exchange
+=== Launching process 3/4 on machine: lama.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/data_exchange
+=== Call to wait_for_all_io
+[Proc 2 : babouin.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 0 : okapi.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 2 : babouin.pedago.ipb.fr : stdout] Info from dsmexec : I'm process 2 / 4 processes total
+[Proc 2 : babouin.pedago.ipb.fr : stdout] Struct size is 520
+=== Received connect_info for rank 2 (520 bytes)
+=== 1/4 clients connected
+[Proc 0 : okapi.pedago.ipb.fr : stdout] Info from dsmexec : I'm process 0 / 4 processes total
+[Proc 0 : okapi.pedago.ipb.fr : stdout] Struct size is 520
+=== Received connect_info for rank 0 (520 bytes)
+=== 2/4 clients connected
+[Proc 3 : lama.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 3 : lama.pedago.ipb.fr : stdout] Info from dsmexec : I'm process 3 / 4 processes total
+[Proc 3 : lama.pedago.ipb.fr : stdout] Struct size is 520
+=== Received connect_info for rank 3 (520 bytes)
+=== 3/4 clients connected
+[Proc 1 : caribou.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 1 : caribou.pedago.ipb.fr : stdout] Info from dsmexec : I'm process 1 / 4 processes total
+[Proc 1 : caribou.pedago.ipb.fr : stdout] Struct size is 520
+=== Received connect_info for rank 1 (520 bytes)
+=== 4/4 clients connected
+=== Broadcasted connect_info to rank 0
+=== Broadcasted connect_info to rank 1
+=== Broadcasted connect_info to rank 2
+=== Broadcasted connect_info to rank 3
+[Proc 1 : caribou.pedago.ipb.fr : stdout] [1] got connection info from dsmexec 
+[Proc 1 : caribou.pedago.ipb.fr : stdout] [1] Process 0 is on machine: okapi.pedago.ipb.fr (port #: 51001)
+[Proc 1 : caribou.pedago.ipb.fr : stdout] [1] Process 1 is on machine: caribou.pedago.ipb.fr (port #: 43433)
+[Proc 1 : caribou.pedago.ipb.fr : stdout] [1] Process 2 is on machine: babouin.pedago.ipb.fr (port #: 38515)
+[Proc 1 : caribou.pedago.ipb.fr : stdout] [1] Process 3 is on machine: lama.pedago.ipb.fr (port #: 47521)
+[Proc 2 : babouin.pedago.ipb.fr : stdout] [2] got connection info from dsmexec 
+[Proc 2 : babouin.pedago.ipb.fr : stdout] [2] Process 0 is on machine: okapi.pedago.ipb.fr (port #: 51001)
+[Proc 2 : babouin.pedago.ipb.fr : stdout] [2] Process 1 is on machine: caribou.pedago.ipb.fr (port #: 43433)
+[Proc 2 : babouin.pedago.ipb.fr : stdout] [2] Process 2 is on machine: babouin.pedago.ipb.fr (port #: 38515)
+[Proc 2 : babouin.pedago.ipb.fr : stdout] [2] Process 3 is on machine: lama.pedago.ipb.fr (port #: 47521)
+=== Child 698495 exited with code 0
+[Proc 3 : lama.pedago.ipb.fr : stdout] [3] got connection info from dsmexec 
+[Proc 3 : lama.pedago.ipb.fr : stdout] [3] Process 0 is on machine: okapi.pedago.ipb.fr (port #: 51001)
+[Proc 3 : lama.pedago.ipb.fr : stdout] [3] Process 1 is on machine: caribou.pedago.ipb.fr (port #: 43433)
+[Proc 3 : lama.pedago.ipb.fr : stdout] [3] Process 2 is on machine: babouin.pedago.ipb.fr (port #: 38515)
+[Proc 3 : lama.pedago.ipb.fr : stdout] [3] Process 3 is on machine: lama.pedago.ipb.fr (port #: 47521)
+=== Child 698496 exited with code 0
+=== Child 698494 exited with code 0
+[Proc 0 : okapi.pedago.ipb.fr : stdout] [0] got connection info from dsmexec 
+[Proc 0 : okapi.pedago.ipb.fr : stdout] [0] Process 0 is on machine: okapi.pedago.ipb.fr (port #: 51001)
+[Proc 0 : okapi.pedago.ipb.fr : stdout] [0] Process 1 is on machine: caribou.pedago.ipb.fr (port #: 43433)
+[Proc 0 : okapi.pedago.ipb.fr : stdout] [0] Process 2 is on machine: babouin.pedago.ipb.fr (port #: 38515)
+[Proc 0 : okapi.pedago.ipb.fr : stdout] [0] Process 3 is on machine: lama.pedago.ipb.fr (port #: 47521)
+=== Child 698493 exited with code 0
+=== dsmexec cleanup ...
+=== Done
+================ data_exchange (try #2) ============
+=== Opening file: /tmp/machine_file
+Proc 0 correspond to machine okapi.pedago.ipb.fr
+Proc 1 correspond to machine caribou.pedago.ipb.fr
+Proc 2 correspond to machine babouin.pedago.ipb.fr
+Proc 3 correspond to machine lama.pedago.ipb.fr
+=== Call to childprocs_mgmt_setup
+=== Created socket on port: 46067
+=== Listener socket port is 46067
+=== Launching process 0/4 on machine: okapi.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/data_exchange
+=== Launching process 1/4 on machine: caribou.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/data_exchange
+=== Launching process 2/4 on machine: babouin.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/data_exchange
+=== Launching process 3/4 on machine: lama.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/data_exchange
+=== Call to wait_for_all_io
+[Proc 1 : caribou.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 2 : babouin.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 1 : caribou.pedago.ipb.fr : stdout] Info from dsmexec : I'm process 1 / 4 processes total
+[Proc 1 : caribou.pedago.ipb.fr : stdout] Struct size is 520
+=== Received connect_info for rank 1 (520 bytes)
+=== 1/4 clients connected
+[Proc 0 : okapi.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 2 : babouin.pedago.ipb.fr : stdout] Info from dsmexec : I'm process 2 / 4 processes total
+[Proc 2 : babouin.pedago.ipb.fr : stdout] Struct size is 520
+=== Received connect_info for rank 2 (520 bytes)
+=== 2/4 clients connected
+[Proc 0 : okapi.pedago.ipb.fr : stdout] Info from dsmexec : I'm process 0 / 4 processes total
+[Proc 0 : okapi.pedago.ipb.fr : stdout] Struct size is 520
+=== Received connect_info for rank 0 (520 bytes)
+=== 3/4 clients connected
+[Proc 3 : lama.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 3 : lama.pedago.ipb.fr : stdout] Info from dsmexec : I'm process 3 / 4 processes total
+[Proc 3 : lama.pedago.ipb.fr : stdout] Struct size is 520
+=== Received connect_info for rank 3 (520 bytes)
+=== 4/4 clients connected
+=== Broadcasted connect_info to rank 0
+=== Broadcasted connect_info to rank 1
+=== Broadcasted connect_info to rank 2
+=== Broadcasted connect_info to rank 3
+[Proc 3 : lama.pedago.ipb.fr : stdout] [3] got connection info from dsmexec 
+[Proc 3 : lama.pedago.ipb.fr : stdout] [3] Process 0 is on machine: okapi.pedago.ipb.fr (port #: 43251)
+[Proc 3 : lama.pedago.ipb.fr : stdout] [3] Process 1 is on machine: caribou.pedago.ipb.fr (port #: 43531)
+[Proc 3 : lama.pedago.ipb.fr : stdout] [3] Process 2 is on machine: babouin.pedago.ipb.fr (port #: 39031)
+[Proc 3 : lama.pedago.ipb.fr : stdout] [3] Process 3 is on machine: lama.pedago.ipb.fr (port #: 34913)
+[Proc 0 : okapi.pedago.ipb.fr : stdout] [0] got connection info from dsmexec 
+[Proc 0 : okapi.pedago.ipb.fr : stdout] [0] Process 0 is on machine: okapi.pedago.ipb.fr (port #: 43251)
+[Proc 0 : okapi.pedago.ipb.fr : stdout] [0] Process 1 is on machine: caribou.pedago.ipb.fr (port #: 43531)
+[Proc 0 : okapi.pedago.ipb.fr : stdout] [0] Process 2 is on machine: babouin.pedago.ipb.fr (port #: 39031)
+[Proc 0 : okapi.pedago.ipb.fr : stdout] [0] Process 3 is on machine: lama.pedago.ipb.fr (port #: 34913)
+[Proc 2 : babouin.pedago.ipb.fr : stdout] [2] got connection info from dsmexec 
+[Proc 2 : babouin.pedago.ipb.fr : stdout] [2] Process 0 is on machine: okapi.pedago.ipb.fr (port #: 43251)
+[Proc 2 : babouin.pedago.ipb.fr : stdout] [2] Process 1 is on machine: caribou.pedago.ipb.fr (port #: 43531)
+[Proc 2 : babouin.pedago.ipb.fr : stdout] [2] Process 2 is on machine: babouin.pedago.ipb.fr (port #: 39031)
+[Proc 2 : babouin.pedago.ipb.fr : stdout] [2] Process 3 is on machine: lama.pedago.ipb.fr (port #: 34913)
+=== Child 698510 exited with code 0
+=== Child 698512 exited with code 0
+=== Child 698513 exited with code 0
+[Proc 1 : caribou.pedago.ipb.fr : stdout] [1] got connection info from dsmexec 
+[Proc 1 : caribou.pedago.ipb.fr : stdout] [1] Process 0 is on machine: okapi.pedago.ipb.fr (port #: 43251)
+[Proc 1 : caribou.pedago.ipb.fr : stdout] [1] Process 1 is on machine: caribou.pedago.ipb.fr (port #: 43531)
+[Proc 1 : caribou.pedago.ipb.fr : stdout] [1] Process 2 is on machine: babouin.pedago.ipb.fr (port #: 39031)
+[Proc 1 : caribou.pedago.ipb.fr : stdout] [1] Process 3 is on machine: lama.pedago.ipb.fr (port #: 34913)
+=== Child 698511 exited with code 0
+=== dsmexec cleanup ...
+=== Done
+====================================================
+====================================================
+ 

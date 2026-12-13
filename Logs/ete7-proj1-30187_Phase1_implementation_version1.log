@@ -1,0 +1,51 @@
+=========== Assessing Phase1 implementation status with hello command
+=========== DSMEXEC runs on : nyala 
+=========== Machine file (/tmp/machine_file) contents 
+okapi.pedago.ipb.fr
+caribou.pedago.ipb.fr
+moineau.pedago.ipb.fr
+lama.pedago.ipb.fr
+ 
+=========================================
+ 
+=== Opening file: /tmp/machine_file
+Proc 0 correspond to machine okapi.pedago.ipb.fr
+Proc 1 correspond to machine caribou.pedago.ipb.fr
+Proc 2 correspond to machine moineau.pedago.ipb.fr
+Proc 3 correspond to machine lama.pedago.ipb.fr
+=== Call to childprocs_mgmt_setup
+=== Created socket on port: 39787
+=== Listener socket port is 39787
+=== Launching process 0/4 on machine: okapi.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/hello
+=== Launching process 1/4 on machine: caribou.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/hello
+=== Launching process 2/4 on machine: moineau.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/hello
+=== Launching process 3/4 on machine: lama.pedago.ipb.fr for command: /net/npers/mercier/Cours/ETE7-PROJ1/Suivi_Thor/2026-2027/Repos/ete7-proj1-30187/Phase1/bin/hello
+=== Call to wait_for_all_io
+[Proc 1 : caribou.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 2 : moineau.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 3 : lama.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 0 : okapi.pedago.ipb.fr : stderr] Warning: untrusted X11 forwarding setup failed: xauth key data not generated
+[Proc 3 : lama.pedago.ipb.fr : stdout] Hello World
+[Proc 3 : lama.pedago.ipb.fr : stdout] Hello World ... again
+=== Child 68740 exited with code 0
+[Proc 0 : okapi.pedago.ipb.fr : stdout] Hello World
+[Proc 0 : okapi.pedago.ipb.fr : stdout] Hello World ... again
+[Proc 1 : caribou.pedago.ipb.fr : stdout] Hello World
+[Proc 1 : caribou.pedago.ipb.fr : stdout] Hello World ... again
+=== Child 68737 exited with code 0
+=== Child 68738 exited with code 0
+[Proc 2 : moineau.pedago.ipb.fr : stdout] Hello World
+[Proc 2 : moineau.pedago.ipb.fr : stdout] Hello World ... again
+=== Child 68739 exited with code 0
+=== dsmexec cleanup ...
+=== Done
+
+=========================================================
+================== STATE OF PHASE 1 =====================
+=======                                          ========
+======= NUMBER OF STEPS IMPLEMENTED: 4 out of 4 =========
+=======                                          ========
+=========================================================
+=========================================================
+
+ 

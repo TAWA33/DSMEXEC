@@ -1,0 +1,10 @@
+*.o
+*~
+Phase1/bin/*
+Phase1/libs/*
+Phase1/services/*.a
+Phase1/examples/*
+!Phase1/examples/*.c
+Phase2/*.a 
+Phase2/examples/*
+!Phase2/examples/*.c
